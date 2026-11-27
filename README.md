@@ -17,8 +17,9 @@
   </p>
 </div>
 
-Somno is a smartphone system<p><strong><a href="https://sushxnthd.github.io/portfolio/work/somno/">Portfolio case study</a></strong></p>
- for understanding fatigue relative to your own alert baseline. It combines reaction-time performance, on-device facial and ocular features, subjective sleepiness and recent sleep history into a transparent **Sleep Deprivation Index (SDI)**, then turns that state estimate into recovery guidance, longitudinal insights and Smart Wake decisions.
+**Solo project.** [Portfolio case study](https://sushxnthd.github.io/portfolio/work/somno/)
+
+Somno is a smartphone system for understanding fatigue relative to your own alert baseline. It combines reaction-time performance, on-device facial and ocular features, subjective sleepiness and recent sleep history into a transparent **Sleep Deprivation Index (SDI)**, then turns that state estimate into recovery guidance, longitudinal insights and Smart Wake decisions.
 
 Instead of treating sleep as a single number, Somno models fatigue as a changing personal state. The system tracks how your cognition, facial fatigue signals, perceived sleepiness and accumulated sleep shortfall move together over time.
 
