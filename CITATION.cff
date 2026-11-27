@@ -5,12 +5,6 @@ type: software
 authors:
   - family-names: "Dasari"
     given-names: "Sushanth"
-  - family-names: "Shukla"
-    given-names: "Atharv"
-  - family-names: "Rana"
-    given-names: "Shourya Veer Singh"
-  - family-names: "Gahlot"
-    given-names: "Dev"
 repository-code: "https://github.com/sushxnthd/somno"
 url: "https://sushxnthd.github.io/somno/"
 version: "27"
